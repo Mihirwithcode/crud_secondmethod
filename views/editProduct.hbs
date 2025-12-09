@@ -1,0 +1,37 @@
+<html>
+  <head>
+    <title>Edit Product</title>
+  </head>
+  <body>
+
+    <h2>Edit Product</h2>
+
+    <form action='/api/products/update/{{product._id}}' method='POST'>
+      <label>Name
+        <input type='text' name='name' value='{{product.name}}' required />
+      </label><br /><br />
+
+      <label>Quantity
+        <input
+          type='number'
+          name='quantity'
+          value='{{product.quantity}}'
+          required
+        /></label><br /><br />
+
+      <label>Price
+        <input
+          type='number'
+          name='price'
+          value='{{product.price}}'
+          required
+        /></label><br /><br />
+
+      <button type='submit'>Update Product</button>
+    </form>
+
+    <br />
+    <a href='/products'>Back to List</a>
+
+  </body>
+</html>
